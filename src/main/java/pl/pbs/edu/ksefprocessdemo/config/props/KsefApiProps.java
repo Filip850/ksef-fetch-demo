@@ -11,10 +11,24 @@ public class KsefApiProps extends KsefApiProperties {
 
   @Value("${ksef.url}")
   private String ksefUrl;
+  @Value("${ksef.sufix.url}")
+  private String ksefSufixUrl;
+  @Value("${ksef.qr.url}")
+  private String ksefQrUrl;
 
   @Override
   public String getBaseUri() {
     return ksefUrl;
+  }
+
+  @Override
+  public String getSuffixUri() {
+    return ksefSufixUrl;
+  }
+
+  @Override
+  public String getQrUri() {
+    return ksefQrUrl;
   }
 
   @Override
