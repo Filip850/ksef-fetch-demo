@@ -92,8 +92,13 @@ public class KsefIntegrationService {
   private InvoiceExportStatus poolUntilPackageReady(String referenceNumber) throws KsefPackagePoolException {
     log.debug("Package pooling starts...");
     ScheduledExecutorService scheduler = Executors.newSingleThreadScheduledExecutor();
+    // IMPORTANT: In the private business-logic layer (not included in this repository),
+    // CompletableFuture was mistakenly declared as a class-level field.
+    // Since CompletableFuture can be completed only once, reusing the same instance
+    // across multiple operations leads to incorrect behavior.
+    // If you extend or fork this integration, always create a new CompletableFuture
+    // per operation and pass it between methods as a parameter when needed. :>
     CompletableFuture<InvoiceExportStatus> future = new CompletableFuture<>();
-
     final long timeoutMillis = 60_000 * 30; //30 Minutes
     final long start = System.currentTimeMillis();
 
