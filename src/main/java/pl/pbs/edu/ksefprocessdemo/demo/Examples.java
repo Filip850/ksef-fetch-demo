@@ -61,7 +61,8 @@ public class Examples {
   // Example No. 2 - API package download call
   @PostConstruct
   public void handleInvoicePackage(){
-    handleInvoicePackage(OffsetDateTime.now().minusYears(1),
+    //This can lead to exception from KSeF. It handles only 3 months date range at once
+    handleInvoicePackage(OffsetDateTime.now().minusMonths(2),
         OffsetDateTime.now().plusDays(10));
   }
 
