@@ -38,7 +38,7 @@ public class KsefClientConfig {
 
   @Bean
   public VerificationLinkService initDefaultVerificationLinkService(KsefApiProperties ksefApiProperties) {
-    return new DefaultVerificationLinkService(ksefApiProperties);
+    return new DefaultVerificationLinkService(ksefApiProperties.getQrUri());
   }
 
   @Bean

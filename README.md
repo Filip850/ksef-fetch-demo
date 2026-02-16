@@ -14,6 +14,8 @@ For the proper workflow of this examples, you need to create a `src\main\resourc
 - `ksef.apiToken` – API token. After logging in to your organization, you can obtain an API token from the **Token** tab (See GUI).
 - `ksef.nip` – NIP number of the company.
 - `ksef.url` – For example: `https://ksef-test.mf.gov.pl/` (for testing purposes).
+- `ksef.qr.url` - For example: `https://qr-test.ksef.mf.gov.pl` (for testing purposes)
+- `ksef.sufix.url` - Url suffix for API version (at the moment of this commit: "v2")
 
 ---
 
