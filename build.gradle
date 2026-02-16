@@ -41,7 +41,7 @@ dependencies {
 
 
     //  KSeF Lib Dependencies
-    implementation files("libs/ksef-client-3.0.5.jar")
+    implementation files("libs/ksef-client-3.0.10.jar")
     implementation("eu.europa.ec.joinup.sd-dss:dss-xades:6.3")
     implementation("eu.europa.ec.joinup.sd-dss:dss-token:6.3")
     implementation("com.google.zxing:core:3.5.3")
